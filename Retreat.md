@@ -1,6 +1,7 @@
 # Retreat
 
-* **Type:** Armor (Leggings)
+* **Type:** Enchantment
+* **Equipment Slot:** Armor (Leggings)
 * **Max. Level:** 3
 * **Rarity:** Uncommon
 
