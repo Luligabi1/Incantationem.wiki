@@ -1,5 +1,3 @@
-# Magnetic
-
 * **Type:** Enchantment
 * **Equipment Slot:** Armor 
 * **Max. Level:** 3
