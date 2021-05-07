@@ -1,5 +1,3 @@
-# Bane of the Swines
-
 * **Type:** Enchantment
 * **Equipment Slot:** Weapon
 * **Max. Level:** 5
