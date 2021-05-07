@@ -1,5 +1,3 @@
-# Decay
-
 * **Type:** Enchantment
 * **Equipment Slot:** Weapon
 * **Max. Level:** 3
