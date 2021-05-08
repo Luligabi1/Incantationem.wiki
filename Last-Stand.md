@@ -1,5 +1,5 @@
 * **Type:** Enchantment
-* **Equipment Slot:** Weapon
+* **Equipment Slot:** Armor (Chestplate)
 * **Max. Level:** 3
 * **Rarity:** Rare
 * **Available on Enchantment table?** Yes
