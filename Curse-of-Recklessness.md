@@ -1,5 +1,5 @@
 * **Type:** Curse
-* **Equipment Slot:** Mining Tools
+* **Equipment Slot:** Digging Tools
 * **Max. Level:** -
 * **Rarity:** Very Rare
 * **Available on Enchantment table?** No
