@@ -1,5 +1,5 @@
 * **Type:** Enchantment
-* **Equipment Slot:** Armor 
+* **Equipment Slot:** Armor (Leggings)
 * **Max. Level:** 3
 * **Rarity:** Very Rare
 * **Available on Enchantment table?** Yes
