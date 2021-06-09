@@ -4,4 +4,4 @@
 * **Rarity:** Uncommon
 * **Available on Enchantment table?** Yes
 
-Bunny's Hop gives you permanent jump boost, each level amplifing the effect. _Totally not a CS:GO reference..._
+Bunny's Hop gives you permanent jump boost when standing on top of grass or dirt blocks, each level amplifing the effect. _Totally not a CS:GO reference..._
