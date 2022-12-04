@@ -1,6 +1,6 @@
 ### Enchantments
 
-* [Bane of the Swines](https://github.com/Luligabi1/Incantationem/wiki/Bane-of-the-Swines)
+* [Bane of the Swine](https://github.com/Luligabi1/Incantationem/wiki/Bane-of-the-Swine)
 * [Bunny's Hop](https://github.com/Luligabi1/Incantationem/wiki/Bunny's-Hop)
 * [Charmed](https://github.com/Luligabi1/Incantationem/wiki/Charmed)
 * [Decay](https://github.com/Luligabi1/Incantationem/wiki/Decay)
